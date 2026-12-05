@@ -1,0 +1,3 @@
+interface:
+  display_name: "Keil Flash"
+  short_description: "Windows 上的 Keil MDK 编译与烧写，支持日志判定和超时"
